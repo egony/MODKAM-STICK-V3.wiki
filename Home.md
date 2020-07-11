@@ -43,7 +43,7 @@
 
 Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
-Прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02)
+Прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02).
 
 В конфиге zigbee2mqtt требуется явно указать:
 
@@ -86,7 +86,8 @@
 
 Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
-Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2.zip) этой платы для классического модуля.
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2_alt.zip) этой платы для альтернативного модуля.
 
 ## Бонус. Стик на cc1352 (модуль Ebyte E79)
 
