@@ -2,6 +2,8 @@
 
 # Welcome to the MODKAM-STICK-V3 wiki!
 
+Модификации стика v3 (modkam.ru)
+
 dfdsfsdf
 sdfds
 dsfdsffds
