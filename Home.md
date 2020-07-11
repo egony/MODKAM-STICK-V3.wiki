@@ -98,7 +98,7 @@
 
 Модули бывают на разную Sub-1GHz частоту, я брал на 433 МГц. 
 
-Прошивается через jtag (использовал j-link v8) прошивкой [Z-Stack_3.x.0 от Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P_2_20200417.zip).
+Прошивается через [jtag](https://modkam.ru/?p=1188) (использовал j-link v8) прошивкой [Z-Stack_3.x.0 от Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P_2_20200417.zip).
 
 Как ни странно, вполне сносно работает. Странно, т.к. усилитель в модуле e79 подключен к тракту 433 MГц и есть рассогласование. Модуль с Sub-1GHz частотой 900 МГц - не тестировался.
 
