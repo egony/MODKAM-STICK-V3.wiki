@@ -86,8 +86,8 @@
 
 Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
-[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2.zip) этой платы для классического модуля.
-[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2_alt.zip) этой платы для альтернативного модуля.
+Герберы шилда для [классического модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2.zip).
+Герберы шилда для [альтернативного модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2_alt.zip).
 
 ## Бонус. Стик на cc1352 (модуль Ebyte E79)
 
