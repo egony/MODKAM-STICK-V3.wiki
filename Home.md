@@ -85,7 +85,7 @@
 
 Следует также помнить, что использование USB3 на одноплатнике может негативно влиять на работоспособность шилда (впрочем, это справедливо и для стиков).
 
-Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
+Для получения базовой информации по конфигурированию одноплатников смотрите [памятку](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/readme_pi_shield.txt).
 
 Герберы шилда для [классического модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2.zip).
 Герберы шилда для [альтернативного модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/Pi_Shield_v1.2_alt.zip).
