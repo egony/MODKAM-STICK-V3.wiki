@@ -15,13 +15,16 @@
 
 ## "Классическая" модификация стика v3.
 
-!["Классическая" модификация стика v3](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
-
 Оригинальная схема, оригинальная прошивка. Создавался для удобства сборки и для реализации возможности прошивки через USB-UART.
+
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
 
 Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
 ## Модификация стика, работающяя через USB-UART. 
+
+1. Для прошивки с использованием backdoor bootloader не требует переходника USB-UART (он уже распаян на плате).
+2. Меньше всего деталей для пайки :)
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_uart.jpg)
 
@@ -29,21 +32,29 @@
 
 Использован чип ch340c (именно "с" в конце).
 
-1. Для прошивки с использованием backdoor bootloader не требует переходника USB-UART (он уже распаян на плате).
-2. Меньше всего деталей для пайки :)
-
 Прошивать прошивкой с поддержкой flow control, например MODKAMRU_V3_UART-flow-control_with_SBL.hex
 
 В конфиге zigbee2mqtt требуется явно указать:
 
-----------------------
-> serial:
->   port: /dev/ttyUSB0 # <--- уточнить, какой порт в системе появился при включении стика
+    serial:
+      port: /dev/ttyUSB0 # <--- уточнить, какой порт в системе появился при включении стика
 
-> advanced:
->   baudrate: 115200
->   rtscts: true
-----------------------
+    advanced:
+      baudrate: 115200
+      rtscts: true
 
+Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
+## Универсальная плата (классика или UART на выбор)
+
+Модификация платы, которую можно собрать в двух вариантах:
+1. как "классический" стик v3 (который работает через встроенный USB модуля cc2538). Прошивать обычной прошивкой для USB.
+2. как стик, работающий через USB-UART (использован чип ch340е). Будет то же самое, что и предыдущий стик на ch340c. Прошивка и конфигурация аналогичны.
+
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_universal.jpg)
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_universal_sch.png)
+
+Нужно распаивать ТОЛЬКО те детали, которые требуются для конкретной модификации (см. схему).
+
+Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
