@@ -16,7 +16,7 @@
 
 ## "Классическая" модификация стика v3
 
-Оригинальная схема, оригинальная прошивка. Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
+Оригинальная схема, оригинальная прошивка [MODKAMRU_V3_USB_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02). Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
 
@@ -43,7 +43,7 @@
 
 Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
-Прошивать прошивкой с поддержкой **flow control**, например MODKAMRU_V3_UART-flow-control_with_SBL.hex
+Прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02)
 
 В конфиге zigbee2mqtt требуется явно указать:
 
@@ -75,7 +75,7 @@
 Функционал аналогичен стику v3. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
 По мотивам шилда от [@avenit](https://t.me/avenit).
 
-Прошивать прошивкой для UART **без** поддержки flow control, например MODKAMRU_V3_UART-no-flow-control_with_SBL.hex
+Прошивать прошивкой для UART **без** поддержки flow control, например [MODKAMRU_V3_UART-no-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02).
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield_sch.png)
