@@ -73,6 +73,7 @@
 
 Шилд для одноплатников типа Raspberry Pi, Orange Pi и совместимых по разьему GPIO.
 Функционал аналогичен стику v3. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
+По мотивам шилда от [@avenit](https://t.me/avenit).
 
 Прошивать прошивкой для UART **без** поддержки flow control, например MODKAMRU_V3_UART-no-flow-control_with_SBL.hex
 
