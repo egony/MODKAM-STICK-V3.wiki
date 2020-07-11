@@ -69,9 +69,37 @@
 
 Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
-## Шилд для одноплатников (Raspberry Pi, Orange Pi итп)
+## Шилд для одноплатников
 
+Шилд для одноплатников типа Raspberry Pi, Orange Pi и совместимых по разьему GPIO.
+Функционал аналогичен стику. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
+
+Прошивать прошивкой для UART без поддержки flow control, например MODKAMRU_V3_UART-no-flow-control_with_SBL.hex
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield_sch.png)
 
+Резистор R3 не распаивать!
+Резистор R3 планировался для программного ресета шилда, но эта возможность не тестировалась.
+
+Следует также помнить, что использование USB3 на одноплатнике может негативно влиять на работоспособность шилда.
+
+Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
+
+## Бонус. Стик на cc1352 (модуль Ebyte E79)
+
+Эксперементальный стик на cc1352p ([модуль Ebyte E79](https://aliexpress.ru/item/4000321518715.html)).
+Они бывают на разную Sub-1GHz частоту, я брал на 433 МГц. 
+
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/cc1352_e79.jpg)
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/cc1352_e79_sch.png)
+
+Прошивается через jtag (использовал j-link v8) прошивкой [zstack 3x0 от Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P_2_20200417.zip).
+
+Как ни странно, вполне сносно работает. Странно, т.к. усилитель в модуле e79 подключен к тракту 433 MГц и есть рассогласование.
+
+Требуется коррекция прошивки для поддержки светодиодов и переключения 2.4 ГГц на нужный тракт (будет работать со встроенной антенной).
+
+Пока светодиоды не поддерживаются - не распаивать!
+
+Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
