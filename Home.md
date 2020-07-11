@@ -20,7 +20,7 @@
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
 
-Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/files/v3_egony_rev1.5.zip).
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/raw/master/files/v3_egony_rev1.5.zip) этой платы.
 
 ## "Классическая" модификация для альтернативных модулей
 
@@ -30,7 +30,7 @@
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_alt.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_alt_sch.png)
 
-Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/files/v3_egony_rev1.5_alt.zip).
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/raw/master/files/v3_egony_rev1.5_alt.zip) этой платы.
 
 ## Модификация стика со встроенным USB-UART
 
@@ -54,7 +54,7 @@
       baudrate: 115200
       rtscts: true
 
-Герберы для этой платы для классического модуля [брать тут](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.8_uart.zip).
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.8_uart.zip) этой платы для классического модуля. Для альтернативного модуля плата не тестировалась.
 
 ## Универсальная плата (классика или UART на выбор)
 
@@ -112,4 +112,4 @@
 
 Пока светодиоды не поддерживаются - не распаивать!
 
-Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/cc1352_E79_egony_rev1.0.zip).
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/cc1352_E79_egony_rev1.0.zip) этой платы.
