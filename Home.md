@@ -54,7 +54,7 @@
       baudrate: 115200
       rtscts: true
 
-[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.8_uart.zip) этой платы для классического модуля. Для альтернативного модуля плата не тестировалась.
+[Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.8_uart.zip) этой платы для классического модуля. Для альтернативного модуля плата не готова.
 
 ## Универсальная плата (классика или UART на выбор)
 
@@ -68,7 +68,7 @@
 Нужно распаивать ТОЛЬКО те детали, которые требуются для конкретной модификации (см. схему).
 
 Герберы платы для [классического модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.7_universal.zip).
-Герберы платы для [альтернативного модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.7_universal_alt.zip).
+Герберы платы для [альтернативного модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.7_universal_alt.zip) (плата не тестировалась!).
 
 ## Шилд для одноплатников
 
