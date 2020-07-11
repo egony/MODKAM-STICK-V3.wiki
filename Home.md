@@ -88,13 +88,14 @@
 ## Бонус. Стик на cc1352 (модуль Ebyte E79)
 
 Эксперементальный стик на cc1352p ([модуль Ebyte E79](https://aliexpress.ru/item/4000321518715.html)).
-Изначально модуль был протестирован [Palco](t.me/Co_palko), по мотивам его изысканий родился этот стик.
-Модули бывают на разную Sub-1GHz частоту, я брал на 433 МГц. 
+Изначально модуль был протестирован [@Palco](https://t.me/Co_palko), по мотивам его изысканий родился этот стик.
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/cc1352_e79.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/cc1352_e79_sch.png)
 
-Прошивается через jtag (использовал j-link v8) прошивкой [zstack 3x0 от Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P_2_20200417.zip).
+Модули бывают на разную Sub-1GHz частоту, я брал на 433 МГц. 
+
+Прошивается через jtag (использовал j-link v8) прошивкой [Z-Stack_3.x.0 от Koenkk](https://github.com/Koenkk/Z-Stack-firmware/blob/master/coordinator/Z-Stack_3.x.0/bin/CC1352P_2_20200417.zip).
 
 Как ни странно, вполне сносно работает. Странно, т.к. усилитель в модуле e79 подключен к тракту 433 MГц и есть рассогласование. Модуль с Sub-1GHz частотой 900 МГц - не тестировался.
 
