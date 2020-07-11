@@ -41,7 +41,7 @@
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_uart_sch.png)
 
-Использован чип ch340c (именно "с" в конце).
+Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
 Прошивать прошивкой с поддержкой **flow control**, например MODKAMRU_V3_UART-flow-control_with_SBL.hex
 
@@ -93,6 +93,8 @@
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/cc1352_e79.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/cc1352_e79_sch.png)
+
+Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
 Модули бывают на разную Sub-1GHz частоту, я брал на 433 МГц. 
 
