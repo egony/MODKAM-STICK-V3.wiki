@@ -69,3 +69,9 @@
 
 Герберы для этой платы [брать тут](https://github.com/egony/MODKAM-STICK-V3/raw/master/v3_egony_rev1.5.zip).
 
+## Шилд для одноплатников (Raspberry Pi, Orange Pi итп)
+
+
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield.jpg)
+![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield_sch.png)
+
