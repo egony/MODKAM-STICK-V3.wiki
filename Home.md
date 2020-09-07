@@ -54,7 +54,7 @@
       baudrate: 115200
       rtscts: false
 
-Можно также прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02). Но на raspberry pi эта прошивка не работает, нужно разбираться (на Orange Pi PC и в Windows при этом работает нормально). В конфиге zigbee2mqtt нужно указать:
+Можно также прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02). Эта прошивка нормально работает на Orange Pi PC и в Windows, но не работает на raspberry pi (нужно разбираться почему). В конфиге zigbee2mqtt нужно указать:
 
     advanced:
       baudrate: 115200
