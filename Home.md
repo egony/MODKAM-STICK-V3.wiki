@@ -43,7 +43,7 @@
 
 Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
-Прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02).
+Прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-no-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02).
 
 В конфиге zigbee2mqtt порт будет выглядеть примерно так:
 
