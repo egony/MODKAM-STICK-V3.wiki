@@ -45,14 +45,14 @@
 
 Прошивать прошивкой с поддержкой **flow control**, например [MODKAMRU_V3_UART-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02).
 
-В конфиге zigbee2mqtt требуется явно указать:
+В конфиге zigbee2mqtt порт будет выглядеть примерно так:
 
     serial:
       port: /dev/ttyUSB0 # <--- уточнить, какой порт в системе появился при включении стика
 
     advanced:
       baudrate: 115200
-      rtscts: true
+      rtscts: false
 
 [Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.8_uart.zip) этой платы для классического модуля. Для альтернативного модуля плата не готова.
 
