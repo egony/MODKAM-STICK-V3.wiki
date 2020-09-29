@@ -120,3 +120,8 @@
 Пока светодиоды не поддерживаются - не распаивать!
 
 [Герберы](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/cc1352_E79_egony_rev1.0.zip) этой платы.
+
+## Что дальше?
+
+ZigBee координатор на базе чипа cc2652p - читать на [Wiki проекта](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki)
+
