@@ -123,3 +123,5 @@
 
 ZigBee координатор на базе чипа cc2652p - новый чип, новый стек, новые баги :) Читать на [Wiki проекта](https://github.com/egony/cc2652p_E72-2G4M20S1E/wiki).
 
+![](https://github.com/egony/cc2652p_E72-2G4M20S1E/blob/master/images/cc2652p_E72-2G4M20S1E_rev.1.5.jpg)
+
