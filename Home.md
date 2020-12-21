@@ -75,7 +75,7 @@
 Нужно распаивать ТОЛЬКО те детали, которые требуются для конкретной модификации (см. схему).
 
 Герберы платы для [классического модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.7_universal.zip).
-Герберы платы для [альтернативного модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.7_universal_alt.zip) (плата не тестировалась!).
+Герберы платы для [альтернативного модуля](https://github.com/egony/MODKAM-STICK-V3/blob/master/files/v3_egony_rev1.7_universal_alt.zip) (плата не тестировалась! Резисторы R9=R11, R10=R12). 
 
 ## Шилд для одноплатников
 
