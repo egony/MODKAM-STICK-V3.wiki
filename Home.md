@@ -16,7 +16,9 @@
 
 ## "Классическая" модификация стика v3
 
-Оригинальная схема, прошивка для работы в режиме USB [от jethome](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_USB_20201010.zip). Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
+Оригинальная схема. Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
+
+Прошивать [прошивкой для работы в режиме USB](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_USB_20201010.zip)
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
 
@@ -43,7 +45,7 @@
 
 Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
-Прошивать прошивкой [для UART](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip). 
+Прошивать [прошивкой для UART](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip). 
 
 В конфиге zigbee2mqtt порт будет выглядеть примерно так:
 
