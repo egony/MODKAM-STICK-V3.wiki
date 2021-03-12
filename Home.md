@@ -16,7 +16,7 @@
 
 ## "Классическая" модификация стика v3
 
-Оригинальная схема, оригинальная прошивка [MODKAMRU_V3_USB_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02). Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
+Оригинальная схема, прошивка для работы в режиме USB [от jethome](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_USB_20201010.zip). Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
 
@@ -43,7 +43,7 @@
 
 Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
-Прошивать прошивкой [MODKAMRU_V3_UART-no-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02). 
+Прошивать прошивкой [для UART](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip). 
 
 В конфиге zigbee2mqtt порт будет выглядеть примерно так:
 
