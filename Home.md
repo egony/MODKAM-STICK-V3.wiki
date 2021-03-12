@@ -18,7 +18,7 @@
 
 Оригинальная схема. Создавался для удобства сборки и для реализации [возможности перепрошивки через USB-UART](https://modkam.ru/?p=1112#comment-2999) (нужен адаптер USB-UART на 3.3v, приобретается отдельно).
 
-Прошивать [прошивкой для работы в режиме USB](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_USB_20201010.zip)
+Прошивать [прошивкой для работы в режиме USB](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_USB_20201010.zip). Шить файл с расширением .hex
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/v3_classic_egony.jpg)
 
@@ -45,7 +45,7 @@
 
 Использован чип ch340c (именно "с" в конце), на схеме - U3.
 
-Прошивать [прошивкой для UART](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip). 
+Прошивать [прошивкой для UART](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip). Шить файл с расширением .hex
 
 В конфиге zigbee2mqtt порт будет выглядеть примерно так:
 
@@ -85,7 +85,7 @@
 Функционал аналогичен стику v3. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
 По мотивам шилда от [@avenit](https://t.me/avenit).
 
-Прошивать прошивкой для UART **без** поддержки flow control, например [этой](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip).
+Прошивать прошивкой для UART **без** поддержки flow control, например [этой](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip). Шить файл с расширением .hex
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield_sch.png)
