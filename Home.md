@@ -85,7 +85,7 @@
 Функционал аналогичен стику v3. Устанавливается на край гребенки GPIO (для Raspbery Pi 2..4 это пины 1-10).
 По мотивам шилда от [@avenit](https://t.me/avenit).
 
-Прошивать прошивкой для UART **без** поддержки flow control, например [MODKAMRU_V3_UART-no-flow-control_with_SBL.hex](https://github.com/egony/MODKAM-STICK-V3/tree/master/firmware/cc2538/Riverieline_2020-02).
+Прошивать прошивкой для UART **без** поддержки flow control, например [этой](https://github.com/jethome-ru/zigbee-firmware/raw/master/ti/coordinator/cc2538_cc2592/JH_2538_2592_ZNP_UART_20201010.zip).
 
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield.jpg)
 ![](https://github.com/egony/MODKAM-STICK-V3/blob/master/images/PiShield_sch.png)
